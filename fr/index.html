@@ -4,14 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil — Knowera</title>
   <meta name="description" content="Knowera regarde les drones armés depuis 2050 : cinq articles, une frise, des films et un glossaire sur la question de qui décide.">
-  <title>Knowera - Accueil</title>
+  <link rel="icon" href="../assets/img/logo-knowera.svg" type="image/svg+xml">
 </head>
 
 <body>
   <header class="entete">
     <a href="index.html" class="logo">
-      <img src="../assets/img/logo-knowera.svg" alt="">
+      <img src="../assets/img/logo-knowera.svg" alt="" width="30" height="17">
       Knowera
     </a>
 
@@ -20,35 +21,34 @@
       <li><a href="index.html" aria-current="page">FR</a></li>
     </ul>
 
-    <details class="menu">
-      <summary>Menu</summary>
-      <nav aria-label="Menu principal">
-        <ol>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="futur-anterieur.html">Le futur antérieur</a></li>
-          <li><a href="drones.html">Les drones aujourd’hui</a></li>
-          <li><a href="machine.html">Comment une machine décide</a></li>
-          <li><a href="film.html">Eye in the Sky</a></li>
-          <li><a href="livre.html">Neuromancien</a></li>
-          <li><a href="frise.html">Frise</a></li>
-          <li><a href="index.html#glossaire">Glossaire</a></li>
-          <li><a href="index.html#a-propos">À propos</a></li>
-          <li><a href="projets.html">Autres projets</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ol>
-        <p>Articles en français</p>
-        <p>© 2026 Projet étudiant, BUT MMI Montbéliard</p>
-      </nav>
-    </details>
+    <button class="bouton-menu" popovertarget="menu">Menu</button>
+    <nav id="menu" class="menu" popover aria-label="Menu principal">
+      <button class="bouton-fermer" popovertarget="menu" popovertargetaction="hide">Fermer</button>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="futur-anterieur.html">Le futur antérieur</a></li>
+        <li><a href="drones.html">Les drones aujourd’hui</a></li>
+        <li><a href="machine.html">Comment une machine décide</a></li>
+        <li><a href="film.html">Eye in the Sky</a></li>
+        <li><a href="livre.html">Neuromancien</a></li>
+        <li><a href="frise.html">Frise</a></li>
+        <li><a href="index.html#glossaire">Glossaire</a></li>
+        <li><a href="index.html#a-propos">À propos</a></li>
+        <li><a href="projets.html">Autres projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>Articles en français</p>
+      <p>© 2026 Projet étudiant, BUT MMI Montbéliard</p>
+    </nav>
   </header>
 
   <main>
     <section class="une">
-      <img src="../assets/img/une.webp" alt="Un drone en vol">
+      <img src="../assets/img/une.webp" alt="Un drone FPV en vol au-dessus des arbres" width="390" height="320">
       <p class="rubrique">Futur antérieur</p>
       <h1>En 2050, les drones auront décidé.</h1>
       <p>Un regard sur les armes autonomes depuis le futur : quand les machines auront choisi qui est une cible, qui aura rendu des comptes ?</p>
-      <p class="signature">Par Yanis · oct. 2026</p>
+      <p class="signature">Par Yanis · <time datetime="2026-10">oct. 2026</time></p>
     </section>
 
     <section class="introduction">
@@ -61,43 +61,43 @@
       <h2 class="etiquette">Les cinq articles</h2>
 
       <article class="carte">
-        <img src="../assets/img/carte-futur-anterieur.webp" alt="">
+        <img src="../assets/img/futur-anterieur.webp" alt="" width="390" height="300">
         <p class="rubrique">Définition</p>
-        <h3>Le futur antérieur, expliqué</h3>
+        <h3><a href="futur-anterieur.html">Le futur antérieur, expliqué</a></h3>
         <p>Un temps pour ce qui sera déjà terminé. Pourquoi le futur antérieur est la bonne façon de regarder les drones.</p>
-        <a href="futur-anterieur.html">Lire l’article →</a>
+        <p class="lire" aria-hidden="true">Lire l’article →</p>
       </article>
 
       <article class="carte">
-        <img src="../assets/img/carte-drones.webp" alt="">
+        <img src="../assets/img/drones.webp" alt="" width="390" height="300">
         <p class="rubrique">Aujourd’hui</p>
-        <h3>Les drones aujourd’hui : qui décide vraiment ?</h3>
+        <h3><a href="drones.html">Les drones aujourd’hui : qui décide vraiment ?</a></h3>
         <p>Bon marché, partout et plus malins chaque année. Les drones obéissent encore aux humains, mais la frontière se brouille déjà.</p>
-        <a href="drones.html">Lire l’article →</a>
+        <p class="lire" aria-hidden="true">Lire l’article →</p>
       </article>
 
       <article class="carte">
-        <img src="../assets/img/carte-machine.webp" alt="">
+        <img src="../assets/img/machine.webp" alt="" width="390" height="300">
         <p class="rubrique">Décryptage</p>
-        <h3>Comment une machine décide de frapper</h3>
+        <h3><a href="machine.html">Comment une machine décide de frapper</a></h3>
         <p>Des capteurs, un logiciel, un humain quelque part. Comment une machine finit par choisir une cible, et où ça dérape.</p>
-        <a href="machine.html">Lire l’article →</a>
+        <p class="lire" aria-hidden="true">Lire l’article →</p>
       </article>
 
       <article class="carte">
-        <img src="../assets/img/carte-film.webp" alt="">
+        <img src="../assets/img/film.webp" alt="" width="390" height="300">
         <p class="rubrique">Film</p>
-        <h3>Eye in the Sky</h3>
+        <h3><a href="film.html">Eye in the Sky</a></h3>
         <p>Une colonelle, un pilote et une fille qui vend du pain. Eye in the Sky montre à quel point un seul ordre de tir est difficile.</p>
-        <a href="film.html">Lire l’article →</a>
+        <p class="lire" aria-hidden="true">Lire l’article →</p>
       </article>
 
       <article class="carte">
-        <img src="../assets/img/carte-livre.webp" alt="">
+        <img src="../assets/img/livre.webp" alt="" width="390" height="300">
         <p class="rubrique">Livre</p>
-        <h3>Neuromancien</h3>
+        <h3><a href="livre.html">Neuromancien</a></h3>
         <p>En 1984, Gibson écrivait sur des machines qui ont leurs propres plans. Neuromancien demande encore qui tient la laisse.</p>
-        <a href="livre.html">Lire l’article →</a>
+        <p class="lire" aria-hidden="true">Lire l’article →</p>
       </article>
     </section>
 
@@ -121,32 +121,32 @@
       <h2>D’autres écrans, la même question</h2>
       <ul>
         <li>
-          <img src="../assets/img/affiche-good-kill.webp" alt="Affiche du film Good Kill">
+          <img src="../assets/img/affiche-good-kill.webp" alt="" width="146" height="190">
           <p>2014</p>
           <h3>Good Kill</h3>
         </li>
         <li>
-          <img src="../assets/img/affiche-slaughterbots.webp" alt="Image du court métrage Slaughterbots">
+          <img src="../assets/img/affiche-slaughterbots.webp" alt="" width="146" height="190">
           <p>2017</p>
           <h3>Slaughterbots</h3>
         </li>
         <li>
-          <img src="../assets/img/affiche-metalhead.webp" alt="Affiche de l’épisode Metalhead de Black Mirror">
+          <img src="../assets/img/affiche-metalhead.webp" alt="" width="146" height="190">
           <p>2017</p>
           <h3>Black Mirror: Metalhead</h3>
         </li>
         <li>
-          <img src="../assets/img/affiche-terminator.webp" alt="Affiche du film Terminator">
+          <img src="../assets/img/affiche-terminator.webp" alt="" width="146" height="190">
           <p>1984</p>
           <h3>Terminator</h3>
         </li>
         <li>
-          <img src="../assets/img/affiche-2001.webp" alt="Affiche du film 2001 : L’Odyssée de l’espace">
+          <img src="../assets/img/affiche-2001.webp" alt="" width="146" height="190">
           <p>1968</p>
           <h3>2001 : L’Odyssée de l’espace</h3>
         </li>
         <li>
-          <img src="../assets/img/affiche-eye-in-the-sky.webp" alt="Affiche du film Eye in the Sky">
+          <img src="../assets/img/affiche-eye-in-the-sky.webp" alt="" width="146" height="190">
           <p>2015</p>
           <h3>Eye in the Sky</h3>
         </li>
@@ -156,6 +156,7 @@
     <section class="a-propos" id="a-propos">
       <p class="etiquette">À propos</p>
       <h2>Salut, moi c’est Yanis</h2>
+      <img src="../assets/img/yanis.webp" alt="Portrait de Yanis" width="96" height="96">
       <p>Je suis étudiant en première année de BUT MMI à Montbéliard. Ce site est mon projet individuel pour l’exercice « Futur antérieur ». J’ai choisi les drones parce qu’ils sont dans l’actualité chaque semaine et que personne ne semble sûr de qui répond quand la machine décide. Un film, Eye in the Sky, et un roman, Neuromancien, me permettent de regarder la même question sous deux angles.</p>
     </section>
 
@@ -163,10 +164,10 @@
       <p class="etiquette">Autres projets</p>
       <h2>D’autres futurs venus de mon groupe</h2>
       <ul>
-        <li><a href="projets.html">Lun’air <span>Mahey Ralambo</span></a></li>
-        <li><a href="projets.html">Ustopia <span>Lena Mazzier</span></a></li>
-        <li><a href="projets.html">AudioVis’ <span>Almasa Salihovic</span></a></li>
-        <li><a href="projets.html">Le Rêve Martien <span>Seçil Akca</span></a></li>
+        <li><a href="projets.html">Lun’air <span>Mahey Ralambo</span> <span aria-hidden="true">→</span></a></li>
+        <li><a href="projets.html">Ustopia <span>Lena Mazzier</span> <span aria-hidden="true">→</span></a></li>
+        <li><a href="projets.html">AudioVis’ <span>Almasa Salihovic</span> <span aria-hidden="true">→</span></a></li>
+        <li><a href="projets.html">Le Rêve Martien <span>Seçil Akca</span> <span aria-hidden="true">→</span></a></li>
       </ul>
     </section>
 
@@ -198,13 +199,13 @@
 
   <footer class="pied">
     <a href="index.html" class="logo">
-      <img src="../assets/img/logo-knowera.svg" alt="">
+      <img src="../assets/img/logo-knowera.svg" alt="" width="30" height="17">
       Knowera
     </a>
-    <p class="boutons">
-      <a href="futur-anterieur.html">Lire les articles →</a>
+    <div class="ligne-boutons">
+      <a href="futur-anterieur.html">Lire les articles <span aria-hidden="true">→</span></a>
       <a href="contact.html">Contact</a>
-    </p>
+    </div>
     <nav aria-label="Liens du pied de page">
       <ul>
         <li><a href="index.html">Accueil</a></li>
