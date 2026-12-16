@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Knowera</title>
+  <meta name="description" content="Une question, une remarque ou une source à proposer sur Knowera ? Écrivez à Yanis Talata.">
+  <link rel="icon" href="../assets/img/logo-knowera.svg" type="image/svg+xml">
+</head>
+
+<body>
+  <header class="entete">
+    <a href="index.html" class="logo">
+      <img src="../assets/img/logo-knowera.svg" alt="" width="30" height="17">
+      Knowera
+    </a>
+
+    <ul class="langues">
+      <li><a href="../en/contact.html" hreflang="en" lang="en">EN</a></li>
+      <li><a href="contact.html" aria-current="page">FR</a></li>
+    </ul>
+
+    <button class="bouton-menu" popovertarget="menu">Menu</button>
+    <nav id="menu" class="menu" popover aria-label="Menu principal">
+      <button class="bouton-fermer" popovertarget="menu" popovertargetaction="hide">Fermer</button>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="futur-anterieur.html">Le futur antérieur</a></li>
+        <li><a href="drones.html">Les drones aujourd’hui</a></li>
+        <li><a href="machine.html">Comment une machine décide</a></li>
+        <li><a href="film.html">Eye in the Sky</a></li>
+        <li><a href="livre.html">Neuromancien</a></li>
+        <li><a href="frise.html">Frise</a></li>
+        <li><a href="index.html#glossaire">Glossaire</a></li>
+        <li><a href="index.html#a-propos">À propos</a></li>
+        <li><a href="projets.html">Autres projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>Articles en français</p>
+      <p>© 2026 Projet étudiant, BUT MMI Montbéliard</p>
+    </nav>
+  </header>
+
+  <main>
+    <p class="rubrique">Contact</p>
+    <h1>Restons en contact</h1>
+    <p>Une question, une remarque, une source à lire ? Laissez un message ci-dessous. Le formulaire est une maquette pour l’instant et n’envoie rien.</p>
+
+    <form class="formulaire" method="post">
+      <label for="nom">Nom</label>
+      <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
+
+      <label for="courriel">E-mail</label>
+      <input id="courriel" name="courriel" type="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+
+      <label for="sujet">Sujet</label>
+      <input id="sujet" name="sujet" type="text" placeholder="De quoi s’agit-il ?">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici" required></textarea>
+
+      <button type="submit">Envoyer le message</button>
+    </form>
+
+    <p>Ou écrivez-moi directement à l’adresse en bas de page.</p>
+  </main>
+
+  <footer class="pied">
+    <a href="index.html" class="logo">
+      <img src="../assets/img/logo-knowera.svg" alt="" width="30" height="17">
+      Knowera
+    </a>
+    <div class="ligne-boutons">
+      <a href="index.html">Accueil</a>
+      <a href="futur-anterieur.html">Lire les articles <span aria-hidden="true">→</span></a>
+    </div>
+    <nav aria-label="Liens du pied de page">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#a-propos">À propos</a></li>
+        <li><a href="index.html#glossaire">Glossaire</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>Yanis Talata · Groupe 1B2</p>
+    <p><a href="mailto:yanis.talata@edu.univ-fcomte.fr">yanis.talata@edu.univ-fcomte.fr</a></p>
+    <p>Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département <a href="https://www.iut-nfc.univ-fcomte.fr">MMi de Montbéliard</a>.</p>
+  </footer>
+</body>
+
+</html>
